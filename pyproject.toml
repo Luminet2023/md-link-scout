@@ -1,0 +1,10 @@
+[project]
+name = "md-link-scout"
+version = "0.1.0"
+description = "检查 Markdown 本地链接和内部锚点。"
+requires-python = ">=3.10"
+readme = "README.md"
+license = { text = "MIT" }
+
+[project.scripts]
+md-link-scout = "md_link_scout.cli:main"

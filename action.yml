@@ -1,0 +1,12 @@
+name: "md-link-scout"
+description: "检查 Markdown 本地链接和内部锚点。"
+inputs:
+  args:
+    description: "CLI 参数"
+    required: false
+    default: ""
+runs:
+  using: "composite"
+  steps:
+    - shell: bash
+      run: python3 "$GITHUB_ACTION_PATH/src/md_link_scout/cli.py" ${{ inputs.args }}
